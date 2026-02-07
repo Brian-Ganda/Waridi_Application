@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Mytriapp</string>
+    <string name="hello">Hello</string>
+    <string name="Waridi">Waridi</string>
+    <string name="welcome">Welcome</string>
+    <string name="intro_message">"Welcome intro message "</string>
+    <string name="welcome_screen_image">Welcome Screen Image</string>
+    <string name="go_to_sign_in">Go To Sign In</string>
+    <string name="no_account_yet_msg">No Account Yet? Sign Up</string>
+    <string name="back_button">back button</string>
+    <string name="create_new_account">Create new account</string>
+    <string name="full_name">Enter Name</string>
+    <string name="enter_your_name">Enter your name here</string>
+    <string name="email_address">Email address</string>
+    <string name="sample_email">"Enter email here "</string>
+    <string name="create_password">Create password</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="sign_in">Sign In</string>
+</resources>

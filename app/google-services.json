@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "715881771502",
+    "project_id": "tree-app-15678",
+    "storage_bucket": "tree-app-15678.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715881771502:android:ac9489759e07e7bf371eff",
+        "android_client_info": {
+          "package_name": "com.brians.mytriapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXXczjgtaOvlk2iMZ-Nk6GXgRQ4i3pX8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
